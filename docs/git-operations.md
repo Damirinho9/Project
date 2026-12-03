@@ -1,8 +1,10 @@
 # Операции Git
 
-Публичная ветка проекта: https://github.com/Damirinho9/Project/tree/sport-event-manager-witte
+Публичная ветка проекта:
 
-Основные операции, использованные в работе:
+https://github.com/Damirinho9/Project/tree/sport-event-manager-witte
+
+В проекте используются основные команды Git:
 
 ```sh
 git config --list
@@ -23,4 +25,4 @@ git fetch
 git pull
 ```
 
-Локальная история и Git bundle сохранены в сдачном комплекте. Публичная копия размещена в отдельной ветке существующего публичного репозитория, чтобы не изменять его основную ветку.
+`git config` используется для настройки параметров Git, `git init` - для создания локального репозитория, `git add` и `git commit` - для фиксации изменений. Команды `git branch` и `git switch` применяются для работы с ветками, `git stash` - для временного сохранения незавершенных изменений. Команды `git remote`, `git push`, `git clone`, `git fetch` и `git pull` обеспечивают работу с удаленным репозиторием.
